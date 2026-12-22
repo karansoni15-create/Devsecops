@@ -1,3 +1,15 @@
+# DevSecOps scanning lab (Snyk Goof)
+
+This repository is a copy of [Snyk's Goof](https://github.com/snyk-labs/nodejs-goof), an intentionally vulnerable Node.js app, which I used as a target for a DevSecOps static analysis and dependency scanning lab. The application code and most of the history belong to the Snyk team.
+
+**What I added:** a SonarCloud configuration (`sonar-project.properties`) to run static analysis on the project alongside the existing CodeQL and Snyk workflows in `.github/workflows/`.
+
+**Do not deploy this app anywhere reachable from the internet.** It is vulnerable by design.
+
+The original README follows.
+
+---
+
 # Goof - Snyk's vulnerable demo app
 [![Known Vulnerabilities](https://snyk.io/test/github/snyk/goof/badge.svg?style=flat-square)](https://snyk.io/test/github/snyk/goof)
 
