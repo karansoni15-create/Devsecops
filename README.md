@@ -1,10 +1,15 @@
 # DevSecOps scanning lab (Snyk Goof)
 
-This repository is a copy of [Snyk's Goof](https://github.com/snyk-labs/nodejs-goof), an intentionally vulnerable Node.js app, which I used as a target for a DevSecOps static analysis and dependency scanning lab. The application code and most of the history belong to the Snyk team.
+## At a glance
 
-**What I added:** a SonarCloud configuration (`sonar-project.properties`) to run static analysis on the project alongside the existing CodeQL and Snyk workflows in `.github/workflows/`.
-
-**Do not deploy this app anywhere reachable from the internet.** It is vulnerable by design.
+| | |
+|---|---|
+| **What it is** | A copy of [Snyk's Goof](https://github.com/snyk-labs/nodejs-goof), a deliberately vulnerable Node.js to-do app, used as the target for a static analysis and dependency scanning lab. The app code and most of the history belong to the Snyk team. |
+| **Why it matters** | It is practice in finding vulnerable code and vulnerable packages automatically on every push, before they reach production. |
+| **How it works** | CodeQL, Snyk and SonarCloud scans run in GitHub Actions (`.github/workflows/`). My addition is the SonarCloud configuration (`sonar-project.properties`). |
+| **Run it** | `docker-compose up --build`, on your own machine only. |
+| **Results** | The SonarCloud quality gate passes. The Snyk jobs need a `SNYK_TOKEN` repository secret before they can run. |
+| **Limits** | Vulnerable by design. **Do not deploy it anywhere reachable from the internet.** |
 
 The original README follows.
 
